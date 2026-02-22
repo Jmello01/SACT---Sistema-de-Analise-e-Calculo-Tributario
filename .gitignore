@@ -1,0 +1,14 @@
+# Ignorar arquivos de cache do Python
+__pycache__/
+*.py[cod]
+
+# Ignorar o ambiente virtual (se você criar um)
+venv/
+.venv/
+
+# Ignorar o banco de dados 
+data/*.db
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
