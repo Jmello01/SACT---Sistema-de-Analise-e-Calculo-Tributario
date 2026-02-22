@@ -1,6 +1,6 @@
 # SACT - Sistema de Análise e Cálculo Tributário 
 
-Projeto desenvolvido para demonstrar competências de Backend voltadas ao **mercado financeiro e tributário**.
+O SACT é uma solução de backend desenvolvida para automatizar a gestão fiscal e análise de risco financeiro para empresas prestadoras de serviço. O sistema integra processamento de dados em tempo real, cálculos tributários dinâmicos e um motor de decisão para concessão de crédito para **mercado financeiro e tributário**.
 
 ##  Tecnologias
 - **Python 3.10+**: Lógica e processamento.
